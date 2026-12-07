@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/hr.PNG?raw=true" alt="HR Dashboard" width="800">
+</p>
 # HR Analytics Project | DEPI
 
 ## Project Overview
