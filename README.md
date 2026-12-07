@@ -14,6 +14,19 @@ The main goal is to analyze Human Resources data to identify workforce trends, u
 
 The project will use Microsoft Power BI and Power Query for data preparation, analysis, and visualization.
 
+
+## Dashboard Preview
+
+<img src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/dashboard1.PNG?raw=true" alt="Dashboard 1" width="100%">
+
+<img src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/dashboard%202.PNG?raw=true" alt="Dashboard 2" width="100%">
+
+<img src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/dashboard%203.PNG?raw=true" alt="Dashboard 3" width="100%">
+
+<img src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/dashboard%204.PNG?raw=true" alt="Dashboard 4" width="100%">
+
+<img src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/dashboard5.PNG?raw=true" alt="Dashboard 5" width="100%">
+
 ## Team Members
 
 - Amr Galal
