@@ -2,7 +2,7 @@
   <img src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/hr.PNG?raw=true" alt="HR Dashboard" width="800">
 </p>
 
-  <video src="https://github.com/user-attachments/assets/fcde75b4-91d8-450f-936c-d6a39dc7b802" width="100%" controls></video>
+  <video src="https://github.com/KyrillosMaurice/human-Resources-projects-.DEPI/blob/main/HR_Analytics_Final_Video_v2.mp4" width="100%" controls></video>
 
 
 # HR Analytics Project | DEPI
